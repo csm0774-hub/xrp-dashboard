@@ -1,35 +1,19 @@
 {
- "updatedAt": 1796138675579,
- "lastLedger": 108696331,
- "lastClose": 1796133141000,
- "ledgersThisRun": 28,
- "skipped": 1983,
+ "updatedAt": 1796145274896,
+ "lastLedger": 108697958,
+ "lastClose": 1796139641000,
+ "ledgersThisRun": 36,
+ "skipped": 1499,
  "node": "wss://xrplcluster.com/",
  "price": {
-  "krw": 1265.13,
-  "usd": 0.95201,
-  "ch": 2.974457062758569
+  "krw": 1264.5,
+  "usd": 0.95247,
+  "ch": 2.2352612650328227
  },
- "upbit": 1280,
+ "upbit": 1281,
  "amend": {
   "enabled": 98,
-  "majorities": [
-   {
-    "h": "81BD2619B6B3C8625AC5D0BC01DE17F06C3F0AB95C7C87C93715B87A4FD240D8",
-    "name": "SingleAssetVault",
-    "close": 848950731
-   },
-   {
-    "h": "565B90CA1AB2B9D42208ED10884188C64F9E19083DECB9634AAF06EB03299509",
-    "name": "LendingProtocol",
-    "close": 849104522
-   },
-   {
-    "h": "A360E2BFD775A5B0DCE1C36C16DF31B72735A57584FD163655D2F9564F8E7AC8",
-    "name": "LendingProtocolV1_1",
-    "close": 849104522
-   }
-  ]
+  "majorities": []
  },
  "amendNames": {
   "00C1FC4A53E60AB02C864641002B3172F38677E29C26C5406685179B37E1EDAC": "RequireFullyCanonicalSig",
