@@ -1,16 +1,16 @@
 {
- "updatedAt": 1796470614568,
- "lastLedger": 108780434,
- "lastClose": 1796465250000,
- "ledgersThisRun": 44,
- "skipped": 738,
+ "updatedAt": 1796474311009,
+ "lastLedger": 108781383,
+ "lastClose": 1796468901000,
+ "ledgersThisRun": 32,
+ "skipped": 825,
  "node": "wss://xrplcluster.com/",
  "price": {
-  "krw": 975.86,
-  "usd": 0.740287,
-  "ch": -9.718561261929713
+  "krw": 951.48,
+  "usd": 0.721791,
+  "ch": -12.842051197893465
  },
- "upbit": 1020,
+ "upbit": 1002,
  "amend": {
   "enabled": 98,
   "majorities": []
