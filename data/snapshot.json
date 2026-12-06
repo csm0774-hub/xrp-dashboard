@@ -1,16 +1,16 @@
 {
- "updatedAt": 1796549077787,
- "lastLedger": 108800666,
- "lastClose": 1796543870000,
- "ledgersThisRun": 100,
- "skipped": 718,
+ "updatedAt": 1796552488084,
+ "lastLedger": 108801551,
+ "lastClose": 1796547312000,
+ "ledgersThisRun": 120,
+ "skipped": 737,
  "node": "wss://xrplcluster.com/",
  "price": {
-  "krw": 977.73,
-  "usd": 0.742119,
-  "ch": -1.2797819337587306
+  "krw": 985.69,
+  "usd": 0.748158,
+  "ch": -1.1625642592772183
  },
- "upbit": 1024,
+ "upbit": 1033,
  "amend": {
   "enabled": 98,
   "majorities": []
@@ -125,10 +125,10 @@
   "FF2D1E13CF6D22427111B967BD504917F63A900CECD320D6FD3AC9FA90344631": "fixPriceOracleOrder"
  },
  "amm": {
-  "xrp": 2121708.236497,
-  "rl": 1581354.542967212,
-  "px": 0.745321395168863,
+  "xrp": 2119160.688804,
+  "rl": 1583384.995562093,
+  "px": 0.7471755228036601,
   "fee": 315
  },
- "rlusd": 729272563.2615212
+ "rlusd": 694444826.711521
 }
